@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sivan S — Web & UI Designer</title>
-  <meta name="description" content="Sivan S — web and UI designer from Wayanad, Kerala. Responsive websites built with Figma, HTML, CSS, Tailwind, React, Next.js and WordPress.">
+  <meta name="description" content="Sivan S — web and UI/UX designer from Wayanad, Kerala with 9+ years of experience. Responsive websites built with Figma, HTML, CSS, Tailwind, React, Next.js and WordPress.">
   <meta property="og:title" content="Sivan S — Web & UI Designer">
   <meta property="og:description" content="Selected websites designed and built by Sivan S.">
   <meta property="og:image" content="images/profile-2.jpg">
@@ -152,7 +152,7 @@
     .c-stat p { max-width: 16ch; font-size: 18px; line-height: 1.3; text-align: right; }
 
     .c-skills { grid-column: span 12; }
-    .skill-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .skill-groups { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
     .skill-groups h3 { font-size: 15px; font-weight: 600; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
     .skill-groups h3::before { content: ""; width: 18px; height: 2px; background: var(--accent); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -164,14 +164,35 @@
     .c-contact a::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--ease); }
     .c-contact a:hover::after { transform: scaleX(1); }
 
+    /* ---------- EXPERIENCE ---------- */
+    .xp-layout { display: grid; grid-template-columns: 1.7fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: start; }
+    .timeline { list-style: none; border-top: 1px solid var(--ink); }
+    .job { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--line); position: relative; transition: padding .4s var(--ease); }
+    .job:hover { padding-left: 14px; }
+    .job .when { color: var(--ink-soft); padding-top: 8px; }
+    .job h3 { font-size: clamp(24px, 2.6vw, 36px); font-weight: 650; letter-spacing: -.03em; line-height: 1.1; }
+    .job .org { color: var(--ink-soft); margin-top: 4px; font-size: 16px; }
+    .job ul { list-style: none; margin-top: 16px; display: grid; gap: 8px; }
+    .job ul li { padding-left: 22px; position: relative; font-size: 16px; }
+    .job ul li::before { content: "↳"; position: absolute; left: 0; color: var(--accent); }
+    .job.current .when { color: var(--accent); }
+    .job.current h3::after { content: "Now"; display: inline-block; vertical-align: middle; margin-left: 12px; padding: 4px 10px; border-radius: 99px; background: var(--accent); color: #fff; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+    .edu { position: sticky; top: 90px; }
+    .edu-item { padding: 18px 0; border-top: 1px solid var(--line); }
+    .edu-item:first-of-type { border-top: 0; padding-top: 4px; }
+    .edu-item h4 { font-size: 19px; font-weight: 600; letter-spacing: -.01em; line-height: 1.25; }
+    .edu-item p { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+    .cv { border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+    .cv:hover { color: var(--accent); }
+
     /* ---------- WORK ---------- */
     .work-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; border-bottom: 1px solid var(--ink); padding-bottom: 16px; }
     .toggle { display: inline-flex; background: var(--paper-2); border-radius: 99px; padding: 4px; }
     .toggle button { border: 0; background: transparent; color: var(--ink); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 9px 18px; border-radius: 99px; cursor: pointer; transition: background .3s, color .3s; }
     .toggle button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 1.6vw, 24px); }
-    .tile { display: block; position: relative; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 24px); }
+    .tile { display: block; position: relative; min-width: 0; }
     .tile .shot { border-radius: 20px; overflow: hidden; background: #ececec; aspect-ratio: 1/1; position: relative; }
     .tile .shot img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); transition: transform .9s var(--ease); }
     .tile:hover .shot img { transform: scale(1.24); }
@@ -186,7 +207,7 @@
     .tile .meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 4px 0; }
     .tile h3 { font-size: 20px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
     .tile .meta .mono { color: var(--ink-soft); white-space: nowrap; }
-    .tile .domain { display: block; font-family: var(--mono); font-size: 12px; color: var(--ink-soft); padding: 2px 4px 0; }
+    .tile .domain { display: block; font-family: var(--mono); font-size: 12px; color: var(--ink-soft); padding: 2px 4px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .grid .tile:nth-child(3n+2) { margin-top: 60px; }
 
     .list { display: none; }
@@ -209,7 +230,7 @@
     .contact .mono { color: rgba(241, 237, 230, .55); }
     .contact h2 { font-size: clamp(56px, 11vw, 190px); line-height: .86; letter-spacing: -.055em; font-weight: 750; margin: 24px 0 56px; position: relative; }
     .contact h2 .serif { color: var(--accent); font-weight: 400; letter-spacing: -.02em; }
-    .contact-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; position: relative; }
+    .contact-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; position: relative; }
     .contact-links a { border: 1px solid rgba(241, 237, 230, .18); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 30px; transition: background .35s, color .35s, border-color .35s, transform .35s var(--ease); }
     .contact-links a strong { font-size: clamp(18px, 1.8vw, 26px); font-weight: 500; letter-spacing: -.02em; word-break: break-word; }
     .contact-links a:hover { background: var(--accent); border-color: var(--accent); transform: translateY(-4px); }
@@ -223,11 +244,14 @@
 
     /* ---------- RESPONSIVE ---------- */
     @media (max-width: 1024px) {
-      .grid { grid-template-columns: repeat(2, 1fr); }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid .tile:nth-child(3n+2) { margin-top: 0; }
       .grid .tile:nth-child(2n) { margin-top: 50px; }
       .c-intro, .c-fact, .c-stat { grid-column: span 12; }
+      .contact-links { grid-template-columns: 1fr 1fr; }
       .skill-groups { grid-template-columns: 1fr 1fr; }
+      .xp-layout { grid-template-columns: 1fr; }
+      .edu { position: static; }
     }
     @media (max-width: 760px) {
       .nav ul li:not(:last-child) { display: none; }
@@ -241,8 +265,17 @@
       .sec-head { grid-template-columns: 1fr; gap: 8px; }
       .sec-head .mono { padding-top: 0; }
       .skill-groups { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 6px; }
+      .job .when { padding-top: 0; }
+      .hero-bottom .scroll { display: none; }
       .c-fact { grid-template-columns: 1fr 1fr; }
-      .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+      .grid .tile:nth-child(2n) { margin-top: 32px; }
+      .tile .shot { border-radius: 14px; }
+      .tile .shot img, .tile:hover .shot img { transform: scale(1.02); }
+      .tile .shot::after { display: none; }
+      .tile .meta { padding-top: 10px; }
+      .tile .domain { font-size: 11px; }
       .tile h3 { font-size: 16px; }
       .tile .meta .mono { display: none; }
       .row-item { grid-template-columns: 40px 1fr 30px; gap: 12px; }
@@ -267,6 +300,7 @@
     <a href="#home" class="brand"><span class="dot"></span>Sivan S</a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#contact" class="cta">Contact</a></li>
     </ul>
@@ -275,8 +309,8 @@
   <!-- HERO -->
   <header class="hero wrap" id="home">
     <div class="hero-top mono">
-      <span class="status"><i></i>Available for projects</span>
-      <span class="hide-sm">Wayanad, Kerala — India</span>
+      <span class="status"><i></i>Open to new opportunities</span>
+      <span class="hide-sm">9+ years · Wayanad, Kerala</span>
       <span class="hide-sm" id="clock">IST</span>
     </div>
 
@@ -300,17 +334,17 @@
     </div>
 
     <div class="hero-bottom">
-      <p>I'm Sivan — I design and build <em>responsive websites</em> that look sharp on every screen, from first Figma frame to live launch.</p>
+      <p>I'm Sivan — for 9+ years I've turned designs into <em>responsive, accessible websites</em>, from first Figma frame to live launch.</p>
       <p class="mono" style="color:var(--ink-soft);font-size:12px;line-height:1.8">Figma · Adobe XD · Tailwind<br>React · Next.js · WordPress</p>
-      <a href="#work" class="scroll mono">See work <span>↓</span></a>
+      <div style="display:flex;gap:18px;align-items:center"><a href="resume.pdf" target="_blank" rel="noopener" class="mono cv">Download CV ↗</a><a href="#work" class="scroll mono">See work <span>↓</span></a></div>
     </div>
   </header>
 
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Web Design</span><span>Responsive</span><span>Figma</span><span>Adobe XD</span><span>Photoshop</span><span>Illustrator</span><span>Tailwind</span><span>React</span><span>Next.js</span><span>WordPress</span><span>Magento</span>
-      <span>Web Design</span><span>Responsive</span><span>Figma</span><span>Adobe XD</span><span>Photoshop</span><span>Illustrator</span><span>Tailwind</span><span>React</span><span>Next.js</span><span>WordPress</span><span>Magento</span>
+      <span>Web Design</span><span>Responsive</span><span>Figma</span><span>Adobe XD</span><span>Photoshop</span><span>Illustrator</span><span>Tailwind</span><span>React</span><span>Next.js</span><span>JavaScript</span><span>WordPress</span><span>Magento</span>
+      <span>Web Design</span><span>Responsive</span><span>Figma</span><span>Adobe XD</span><span>Photoshop</span><span>Illustrator</span><span>Tailwind</span><span>React</span><span>Next.js</span><span>JavaScript</span><span>WordPress</span><span>Magento</span>
     </div>
   </div>
 
@@ -323,8 +357,8 @@
 
     <div class="bento">
       <div class="card c-intro reveal">
-        <span class="mono">Objective</span>
-        <p>To work in a challenging atmosphere, bringing my skills with <em>utmost sincerity</em> and dedicated smart work — growing your organisation along with mine.</p>
+        <span class="mono">Profile</span>
+        <p>I design visually appealing, <em>user-friendly</em> web layouts and turn them into clean, responsive HTML — working closely with cross-functional teams so every design lands in the final product exactly as intended.</p>
         <div class="sig">
           <span class="mono">Wayanad · Kerala</span>
           <strong class="serif">Sivan S</strong>
@@ -332,9 +366,9 @@
       </div>
 
       <div class="card c-fact reveal">
-        <div><span class="mono">Residence</span><p>Panamaram, Wayanad</p></div>
-        <div><span class="mono">Born</span><p>1989</p></div>
-        <div><span class="mono">Education</span><p>Diploma</p></div>
+        <div><span class="mono">Based in</span><p>Wayanad, Kerala</p></div>
+        <div><span class="mono">Experience</span><p>9+ years</p></div>
+        <div><span class="mono">Currently</span><p>Vanilla Networks, Technopark</p></div>
         <div><span class="mono">Off-screen</span><p>Music &amp; swimming</p></div>
       </div>
 
@@ -355,11 +389,15 @@
           </div>
           <div>
             <h3>Front-end</h3>
-            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap</span><span class="chip">Tailwind</span><span class="chip">React JS</span><span class="chip">Next JS</span></div>
+            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">Bootstrap</span><span class="chip">Tailwind</span><span class="chip">React JS</span><span class="chip">Next JS</span></div>
           </div>
           <div>
             <h3>CMS &amp; Commerce</h3>
             <div class="chips"><span class="chip">WordPress</span><span class="chip">Magento</span></div>
+          </div>
+          <div>
+            <h3>Workflow</h3>
+            <div class="chips"><span class="chip">GitHub</span><span class="chip">Visual Studio</span><span class="chip">Accessibility testing</span></div>
           </div>
         </div>
       </div>
@@ -371,10 +409,63 @@
     </div>
   </section>
 
+  <!-- EXPERIENCE -->
+  <section class="wrap" id="experience">
+    <div class="sec-head reveal">
+      <span class="mono">(02) — Experience</span>
+      <h2>Nine years of <span class="serif">pixels</span><br>to production.</h2>
+    </div>
+
+    <div class="xp-layout">
+      <ol class="timeline">
+        <li class="job reveal current">
+          <span class="when mono">06/2019 — Present</span>
+          <div>
+            <h3>Web / UI / UX Designer</h3>
+            <p class="org">Vanilla Networks · Technopark</p>
+            <ul>
+              <li>Design web layouts to match each client's requirements</li>
+              <li>Build responsive HTML layouts from design specifications</li>
+              <li>Optimise pages, including accessibility testing</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job reveal">
+          <span class="when mono">02/2018 — 05/2019</span>
+          <div><h3>Web Designer</h3><p class="org">Nexen Fashion · Kannur</p></div>
+        </li>
+        <li class="job reveal">
+          <span class="when mono">11/2016 — 12/2017</span>
+          <div><h3>Web Designer</h3><p class="org">Global Software Ventures LLP · Wayanad</p></div>
+        </li>
+        <li class="job reveal">
+          <span class="when mono">10/2015 — 06/2016</span>
+          <div><h3>XHTML Trainee</h3><p class="org">Aptara Learning Pvt Ltd · Technopark</p></div>
+        </li>
+      </ol>
+
+      <aside class="edu card reveal">
+        <span class="mono">Education</span>
+        <div class="edu-item">
+          <h4>Diploma — Graphic / Web Designing</h4>
+          <p>Sree Sankaracharya Computer Institute, Kalpetta</p>
+        </div>
+        <div class="edu-item">
+          <h4>Kerala Higher Secondary</h4>
+          <p>Govt Samithy HSS, Meladoor, Thrissur</p>
+        </div>
+        <div class="edu-item">
+          <h4>SSLC</h4>
+          <p>Gandhi Smaraka High School, Ashtamichira</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
   <!-- WORK -->
   <section class="wrap work" id="work" data-view="grid">
     <div class="sec-head reveal">
-      <span class="mono">(02) — Selected work</span>
+      <span class="mono">(03) — Selected work</span>
       <h2>Sites I've <span class="serif">brought</span><br>to life.</h2>
     </div>
 
@@ -395,12 +486,13 @@
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="wrap">
-      <span class="mono">(03) — Contact</span>
+      <span class="mono">(04) — Contact</span>
       <h2>Let's build<br>something <span class="serif">great.</span></h2>
       <div class="contact-links">
         <a href="mailto:sendtosivan@gmail.com"><span class="mono">Email</span><strong>sendtosivan@gmail.com</strong></a>
         <a href="https://wa.me/919562240964" target="_blank" rel="noopener"><span class="mono">WhatsApp</span><strong>Message me ↗</strong></a>
         <a href="tel:+919562240964"><span class="mono">Phone</span><strong>+91 95622 40964</strong></a>
+        <a href="resume.pdf" target="_blank" rel="noopener"><span class="mono">Résumé</span><strong>Download CV ↗</strong></a>
       </div>
       <footer class="mono">
         <span>© <span id="yr"></span> Sivan S</span>
